@@ -53,9 +53,143 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Get activate type, Post activate type, Get batch describe type configurations, Post batch describe type configurations, Get cancel update stack, Post cancel update stack, Get continue update rollback, Post continue update rollback, Get create change set, Post create change set, Get create stack, Post create stack, Get create stack instances, Post create stack instances, Get create stack set, Post create stack set, Get deactivate type, Post deactivate type, Get delete change set, Post delete change set, Get delete stack, Post delete stack, Get delete stack instances, Post delete stack instances, Get delete stack set, Post delete stack set, Get deregister type, Post deregister type, Get describe account limits, Post describe account limits, Get describe change set, Post describe change set, Get describe change set hooks, Post describe change set hooks, Get describe publisher, Post describe publisher, Get describe stack drift detection status, Post describe stack drift detection status, Get describe stack events, Post describe stack events, Get describe stack instance, Post describe stack instance, Get describe stack resource, Post describe stack resource, Get describe stack resource drifts, Post describe stack resource drifts, Get describe stack resources, Post describe stack resources, Get describe stack set, Post describe stack set, Get describe stack set operation, Post describe stack set operation, Get describe stacks, Post describe stacks, Get describe type, Post describe type, Get describe type registration, Post describe type registration, Get detect stack drift, Post detect stack drift, Get detect stack resource drift, Post detect stack resource drift, Get detect stack set drift, Post detect stack set drift, Get estimate template cost, Post estimate template cost, Get execute change set, Post execute change set, Get get stack policy, Post get stack policy, Get get template, Post get template, Get get template summary, Post get template summary, Get import stacks to stack set, Post import stacks to stack set, Get list change sets, Post list change sets, Get list exports, Post list exports, Get list imports, Post list imports, Get list stack instances, Post list stack instances, Get list stack resources, Post list stack resources, Get list stack set operation results, Post list stack set operation results, Get list stack set operations, Post list stack set operations, Get list stack sets, Post list stack sets, Get list stacks, Post list stacks, Get list type registrations, Post list type registrations, Get list type versions, Post list type versions, Get list types, Post list types, Get publish type, Post publish type, Get record handler progress, Post record handler progress, Get register publisher, Post register publisher, Get register type, Post register type, Get rollback stack, Post rollback stack, Get set stack policy, Post set stack policy, Get set type configuration, Post set type configuration, Get set type default version, Post set type default version, Get signal resource, Post signal resource, Get stop stack set operation, Post stop stack set operation, Get test type, Post test type, Get update stack, Post update stack, Get update stack instances, Post update stack instances, Get update stack set, Post update stack set, Get update termination protection, Post update termination protection, Get validate template, Post validate template |
+<details>
+<summary><b>Default</b> (132 operations)</summary>
+
+- Get Activate Type
+- Post Activate Type
+- Get Batch Describe Type Configurations
+- Post Batch Describe Type Configurations
+- Get Cancel Update Stack
+- Post Cancel Update Stack
+- Get Continue Update Rollback
+- Post Continue Update Rollback
+- Get Create Change Set
+- Post Create Change Set
+- Get Create Stack
+- Post Create Stack
+- Get Create Stack Instances
+- Post Create Stack Instances
+- Get Create Stack Set
+- Post Create Stack Set
+- Get Deactivate Type
+- Post Deactivate Type
+- Get Delete Change Set
+- Post Delete Change Set
+- Get Delete Stack
+- Post Delete Stack
+- Get Delete Stack Instances
+- Post Delete Stack Instances
+- Get Delete Stack Set
+- Post Delete Stack Set
+- Get Deregister Type
+- Post Deregister Type
+- Get Describe Account Limits
+- Post Describe Account Limits
+- Get Describe Change Set
+- Post Describe Change Set
+- Get Describe Change Set Hooks
+- Post Describe Change Set Hooks
+- Get Describe Publisher
+- Post Describe Publisher
+- Get Describe Stack Drift Detection Status
+- Post Describe Stack Drift Detection Status
+- Get Describe Stack Events
+- Post Describe Stack Events
+- Get Describe Stack Instance
+- Post Describe Stack Instance
+- Get Describe Stack Resource
+- Post Describe Stack Resource
+- Get Describe Stack Resource Drifts
+- Post Describe Stack Resource Drifts
+- Get Describe Stack Resources
+- Post Describe Stack Resources
+- Get Describe Stack Set
+- Post Describe Stack Set
+- Get Describe Stack Set Operation
+- Post Describe Stack Set Operation
+- Get Describe Stacks
+- Post Describe Stacks
+- Get Describe Type
+- Post Describe Type
+- Get Describe Type Registration
+- Post Describe Type Registration
+- Get Detect Stack Drift
+- Post Detect Stack Drift
+- Get Detect Stack Resource Drift
+- Post Detect Stack Resource Drift
+- Get Detect Stack Set Drift
+- Post Detect Stack Set Drift
+- Get Estimate Template Cost
+- Post Estimate Template Cost
+- Get Execute Change Set
+- Post Execute Change Set
+- Get Get Stack Policy
+- Post Get Stack Policy
+- Get Get Template
+- Post Get Template
+- Get Get Template Summary
+- Post Get Template Summary
+- Get Import Stacks To Stack Set
+- Post Import Stacks To Stack Set
+- Get List Change Sets
+- Post List Change Sets
+- Get List Exports
+- Post List Exports
+- Get List Imports
+- Post List Imports
+- Get List Stack Instances
+- Post List Stack Instances
+- Get List Stack Resources
+- Post List Stack Resources
+- Get List Stack Set Operation Results
+- Post List Stack Set Operation Results
+- Get List Stack Set Operations
+- Post List Stack Set Operations
+- Get List Stack Sets
+- Post List Stack Sets
+- Get List Stacks
+- Post List Stacks
+- Get List Type Registrations
+- Post List Type Registrations
+- Get List Type Versions
+- Post List Type Versions
+- Get List Types
+- Post List Types
+- Get Publish Type
+- Post Publish Type
+- Get Record Handler Progress
+- Post Record Handler Progress
+- Get Register Publisher
+- Post Register Publisher
+- Get Register Type
+- Post Register Type
+- Get Rollback Stack
+- Post Rollback Stack
+- Get Set Stack Policy
+- Post Set Stack Policy
+- Get Set Type Configuration
+- Post Set Type Configuration
+- Get Set Type Default Version
+- Post Set Type Default Version
+- Get Signal Resource
+- Post Signal Resource
+- Get Stop Stack Set Operation
+- Post Stop Stack Set Operation
+- Get Test Type
+- Post Test Type
+- Get Update Stack
+- Post Update Stack
+- Get Update Stack Instances
+- Post Update Stack Instances
+- Get Update Stack Set
+- Post Update Stack Set
+- Get Update Termination Protection
+- Post Update Termination Protection
+- Get Validate Template
+- Post Validate Template
+
+</details>
 
 ---
 

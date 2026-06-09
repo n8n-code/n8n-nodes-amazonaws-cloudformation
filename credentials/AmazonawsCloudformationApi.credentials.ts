@@ -8,7 +8,7 @@ import type {
 export class AmazonawsCloudformationApi implements ICredentialType {
 	name = 'N8nDevAmazonawsCloudformationApi';
 
-	displayName = 'amazonaws-cloudformation API';
+	displayName = 'Amazonaws Cloudformation API';
 
 	icon: Icon = { light: 'file:../nodes/AmazonawsCloudformation/amazonaws-cloudformation.png', dark: 'file:../nodes/AmazonawsCloudformation/amazonaws-cloudformation.dark.png' };
 
@@ -22,7 +22,7 @@ export class AmazonawsCloudformationApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'http://cloudformation.us-east-1.amazonaws.com',
-			description: 'The base URL of your amazonaws-cloudformation API server',
+			description: 'The base URL of your Amazonaws Cloudformation API server',
 		},
 		{
 			displayName: 'API Key',

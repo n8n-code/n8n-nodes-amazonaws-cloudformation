@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class AmazonawsCloudformation implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'amazonaws-cloudformation',
+		displayName: 'Amazonaws Cloudformation',
 		name: 'N8nDevAmazonawsCloudformation',
 		icon: { light: 'file:./amazonaws-cloudformation.png', dark: 'file:./amazonaws-cloudformation.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'CloudFormation allows you to create and manage Amazon Web Services infrastructure deployments predictably and repeatedly. You can use CloudFormation to levera..',
-		defaults: { name: 'amazonaws-cloudformation' },
+		description: 'CloudFormation enables predictable, repeatable AWS infrastructure deployments.',
+		defaults: { name: 'Amazonaws Cloudformation' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
